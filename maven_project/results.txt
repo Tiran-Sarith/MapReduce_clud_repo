@@ -1,0 +1,7 @@
+Asia	TotalRevenue=19293401219.82, TotalOrders=14547
+Australia and Oceania	TotalRevenue=10701522223.73, TotalOrders=8113
+Central America and the Caribbean	TotalRevenue=14553730165.29, TotalOrders=10731
+Europe	TotalRevenue=34241150923.39, TotalOrders=25877
+Middle East and North Africa	TotalRevenue=16921412794.52, TotalOrders=12580
+North America	TotalRevenue=2937002333.49, TotalOrders=2133
+Sub-Saharan Africa	TotalRevenue=34958453406.17, TotalOrders=26019

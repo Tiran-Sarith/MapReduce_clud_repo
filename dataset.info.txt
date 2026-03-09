@@ -1,0 +1,4 @@
+Name: 100,000 Sales Records
+Source: Kaggle
+Size: ~100,000 rows / 100MB
+Link: https://www.kaggle.com/datasets/okhiriadaveoseghale/100000-sales-records
